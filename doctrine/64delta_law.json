@@ -24,6 +24,11 @@
     "Every state-changing event must be traceable in time.",
     "Identical board state and rules must produce the same set of legal actions.",
     "Uncertainty must be represented explicitly, never as a magic move.",
-    "64Δ consumes analytical evidence such as SPC, capability, Pareto, FMEA, OTD, RMA, PM and audit data without pretending to replace their mathematics."
+    "64Δ consumes analytical evidence such as SPC, capability, Pareto, FMEA, OTD, RMA, PM and audit data without pretending to replace their mathematics.",
+    "Squares support concurrent stacked people, assets, work orders, tooling, training cards, trainers, constraints and morale influences, each with provenance and time-bounded dependencies.",
+    "Clock, location, work and qualification mismatches are reconciliation candidates; supervised training is a distinct context, not automatic qualification or a payroll transaction.",
+    "Training consumes current learner and trainer capacity while creating meaningful development opportunities; measure actual morale, competency and QCDSM outcomes.",
+    "64Δ is AXIOM's compounded-factor improvement whiteboard for every KPI; editable coefficients are evidence-linked hypotheses or calibrated effects, never unexplained constants.",
+    "BEAN and management compare scenarios with measured outcomes; simulated changes never mutate authoritative operational records."
   ]
 }
